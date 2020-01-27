@@ -5,7 +5,7 @@
 * Conceptual Art - Baldessari: Appropriation, Performance + Systems
 * Exercise - Creating a Github Account
 
-##### [Processing Community Day](http://www.processing.nyc) is Saturday Feb. 9th @ the New School. Everyone is required to attend.
+##### [Processing Community Day](http://www.processing.nyc) is Saturday Feb. 8th @ the New School. Everyone is required to attend.
 
 ##### Assignment:
 * Choose a John Baldessari work that speaks to you - it can be one from class or (better yet) find one we didn’t discuss. Recreate or reinterpret the work as you see fit. Or come up with a Baldessari-like system to make a work. Create at least three different images. 
