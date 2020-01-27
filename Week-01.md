@@ -2,7 +2,7 @@
 * Intro to Course
 * Review Syllabus 
 * View + discuss student’s previous work + possible directions
-* Conceptual Art - Baldessari
+* Conceptual Art - Baldessari: Appropriation, Performance + Systems
 
 #### Assignment:
 * Choose a John Baldessari work/s that speaks to you - it can be one from class or (better yet) find one we didn’t discuss. Recreate or reinterpret the work as you see fit. Or come up with a Baldessari-like system to make a work. Create at least three different images. 
