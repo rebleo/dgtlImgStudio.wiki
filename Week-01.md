@@ -1,9 +1,9 @@
 ##### Class 01 - Monday January 27
 * Intro to Course
 * Review Syllabus 
-* View + discuss student’s previous work + possible directions
+* Intro to Github + Web Dev
 * Conceptual Art - Baldessari: Appropriation, Performance + Systems
-* Exercise - Creating a Github Account
+
 
 ##### [Processing Community Day](http://www.processing.nyc) is Saturday Feb. 8th @ the New School. Everyone is required to attend.
 
