@@ -1,6 +1,6 @@
 ###### Class Websites
 * [Rebecca](https://rebleo.github.io/)
-* Shailee zxcvlhsdfoas
+* Shailee 
 * Amber (Jiahao)
 * Hsia Wen
 * Sumin
