@@ -11,6 +11,7 @@
 * [Homebrew App Manager](https://brew.sh/)
 * [SSH Key Steps](https://github.com/rebleo/webDevSpring2020/blob/master/week02/gttng.md)
 * [Github Pages](https://pages.github.com/)
+* [Getting Started w/ Windows Powershell](https://docs.microsoft.com/en-us/powershell/scripting/getting-started/getting-started-with-windows-powershell?view=powershell-7)
 ##### [HTML + Unix Resources](https://github.com/rebleo/webDevSpring2020/blob/master/week02/week02.md)
 ##### Assignment
 1. Finish Setting up your class site. Schedule Office hours w/ me if you want extra help.
