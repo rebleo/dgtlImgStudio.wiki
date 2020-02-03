@@ -8,10 +8,13 @@
 ##### Git Resources
 * [Git-Basics](https://github.com/rebleo/webDev2019/blob/master/week04/git-basics.pdf)
 * [Download Git](https://git-scm.com/downloads)
-* [Homebrew App Manager](https://brew.sh/)
 * [SSH Key Steps](https://github.com/rebleo/webDevSpring2020/blob/master/week02/gttng.md)
 * [Github Pages](https://pages.github.com/)
 * [Getting Started w/ Windows Powershell](https://docs.microsoft.com/en-us/powershell/scripting/getting-started/getting-started-with-windows-powershell?view=powershell-7)
+###### Unix
+* [Unix Tutorials](http://www.ee.surrey.ac.uk/Teaching/Unix/)
+* [Unix for Windows](https://www.lemoda.net/windows/windows2unix/windows2unix.html)
+* [What is a URL?](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_is_a_URL)
 ##### [HTML + Unix Resources](https://github.com/rebleo/webDevSpring2020/blob/master/week02/week02.md)
 ##### Assignment
 1. Finish Setting up your class site. Schedule Office hours w/ me if you want extra help.
