@@ -5,6 +5,13 @@
 * Intro to HTML + CSS
 * Demo - Web Development Workflow w/ local HTTP server
 
+##### Git Resources
+* [Git-Basics](https://github.com/rebleo/webDev2019/blob/master/week04/git-basics.pdf)
+* [Download Git](https://git-scm.com/downloads)
+* [Homebrew App Manager](https://brew.sh/)
+* [SSH Key Steps](https://github.com/rebleo/webDevSpring2020/blob/master/week02/gttng.md)
+* [Github Pages](https://pages.github.com/)
+##### [HTML + Unix Resources](https://github.com/rebleo/webDevSpring2020/blob/master/week02/week02.md)
 ##### Assignment
 1. Finish Setting up your class site. Schedule Office hours w/ me if you want extra help.
 2. Read - [The Ecstasy of Communication](http://oldobjectsnewideas.com/_reading/baudrillard_theEcstasyofComunication.pdf) - Jean Baudrillard, 1983
