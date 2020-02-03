@@ -9,5 +9,5 @@
 1. Finish Setting up your class site. Schedule Office hours w/ me if you want extra help.
 2. Read - [The Ecstasy of Communication](http://oldobjectsnewideas.com/_reading/baudrillard_theEcstasyofComunication.pdf) - Jean Baudrillard
   * Go through the text + pull our key phrases that speak to you. Or perhaps just a list of evocative words. After thinking about these phrases or words (or [strings](http://www.linfo.org/string.html)) - make a work that will result in photographic prints. The words must have some relation to the images - they can be the titles, included in the visuals or just the inspiration for whatever you make. **Get tangible prints made + have ready for class**.  Write a post on your site explaining your thinking + PROCESS.  Push the changes to yr repo. 
-1. Attend Processing Community Day on Saturday February 8th
-  * Write about your experience at PCD NYC on your new web site. What did you learn, who did you meet? Include pictures - push the changes to yr repo.
+3. Attend Processing Community Day on Saturday February 8th
+  * Write about your experience at PCD NYC on your new website. What did you learn, who did you meet? Include pictures - push the changes to yr repo.
