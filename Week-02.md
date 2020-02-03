@@ -2,8 +2,9 @@
 * Baldessari Assignment Critique
 * Intro to Git, Github + Github Pages
   * In Class - Github + Web Workshop
-* Quick intro to HTML + CSS
+* Intro to HTML + CSS
 * Demo - Web Development Workflow w/ local HTTP server
+  * In Class - Building a webpage w/ GitHub Pages
 
 ##### Assignment
 1. Finish Setting up your class site. Schedule Office hours w/ me if you want extra help.
