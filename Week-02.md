@@ -6,7 +6,8 @@
 * Quick intro to HTML + CSS
 
 ##### Assignment
-* Attend Processing Community Day on February 8th
-* Finish Setting up your class site. Schedule Office hours w/ me if you want extra help.
-* Write about your experience at PCD NYC on your new web site. What did you learn, who did you meet? Include pictures - push the changes to yr repo.
-* read - [The Ecstasy of Communication](http://oldobjectsnewideas.com/_reading/baudrillard_theEcstasyofComunication.pdf) - Jean Baudrillard
+1. Finish Setting up your class site. Schedule Office hours w/ me if you want extra help.
+2. Attend Processing Community Day on February 8th
+  * Write about your experience at PCD NYC on your new web site. What did you learn, who did you meet? Include pictures - push the changes to yr repo.
+3. Read - [The Ecstasy of Communication](http://oldobjectsnewideas.com/_reading/baudrillard_theEcstasyofComunication.pdf) - Jean Baudrillard
+  * Go through the text + pull our key phrases that speak to you. Or perhaps just a list of evocative words. After thinking about these phrases or words - make a work. The words must have some relation to the images - they can be the titles or just the inspiration. Write a post on your site explaining your thinking. Get tangible prints made + have ready for class. 
