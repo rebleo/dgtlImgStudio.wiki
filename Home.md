@@ -7,5 +7,5 @@
 * Yiwei
 * Tangent (Tianjian)
 * Shi
-* Cara (Kexin)
+* Cara (Kexin) 👿🍜# (https://github.com/kxux3/sukkee.git)
 
