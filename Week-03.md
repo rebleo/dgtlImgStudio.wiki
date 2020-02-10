@@ -4,3 +4,5 @@
 * The Ecstasy of Communication Discussion + Critique
 * Finish Setting Up Github Websites
 ##### Assignment
+1. Finish Setting up your class site. Schedule Office hours w/ me if you want extra help.
+2. Post a link to the homepage [here](https://github.com/rebleo/dgtlImgStudio/wiki).
