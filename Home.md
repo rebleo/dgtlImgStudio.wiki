@@ -1,12 +1,11 @@
 ###### Class Websites
 * Rebecca 🎥 🎥 🎥 -- [My Great Website](https://rebleo.github.io/)
 * Shailee  👍
-* Amber😁
+* Amber😁😋----(https://Jiahao-Fu-Amber.github.io/)
 * Nancy -- [⚡️](https://nancyhuhw.github.io/)
 * Sumin
 * Yiwei🥥
-* Tangent (Tianjian)--[My Website](https://TianjianOkita.github.io/) 
-[My Tumblr](https://tianjiandigitalartspracticum.tumblr.com/)
+* Tangent (Tianjian)
 * Shi
 * Cara (Kexin) 👿🍜# (https://github.com/kxux3/sukkee.git)
 
