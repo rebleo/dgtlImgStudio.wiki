@@ -1,6 +1,6 @@
 ###### Class Websites
 * Rebecca 🎥 🎥 🎥 -- [My Great Website](https://rebleo.github.io/)
-* Shailee 
+* Shailee:) 
 * Amber😁
 * Hsiao Wen
 * Sumin
