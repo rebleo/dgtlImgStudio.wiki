@@ -2,7 +2,7 @@
 * [Rebecca](https://rebleo.github.io/)
 * Shailee 
 * Amber (Jiahao)
-* Hsia Wen
+* Hsiao Wen
 * Sumin
 * Yiwei
 * Tangent (Tianjian)
