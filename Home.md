@@ -4,7 +4,7 @@
 * Amber😁
 * Hsiao Wen
 * Sumin
-* Yiwei^U^
+* Yiwei🥥
 * Tangent (Tianjian)
 * Shi
 * Cara (Kexin) 👿🍜# (https://github.com/kxux3/sukkee.git)
