@@ -8,4 +8,5 @@
 * Tangent (Tianjian)
 * Shi
 * Cara (Kexin) 👿🍜# (https://github.com/kxux3/sukkee.git)
+* Mohit [Digital Imaging Studio- MS](https://mohitshukla02.github.io/)
 
