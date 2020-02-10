@@ -7,6 +7,6 @@
 * Yiwei🥥
 * Tangent (Tianjian)--[My Tumblr](https://tianjiandigitalartspracticum.tumblr.com/)
 * Shi
-* Cara (Kexin) 👿🍜# (kxux3.github.io)
+* Cara (Kexin) 👿🍜# (https://kxux3.github.io)
 * Mohit [Digital Imaging Studio- MS](https://mohitshukla02.github.io/)
 
