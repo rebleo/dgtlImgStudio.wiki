@@ -6,6 +6,6 @@
 * Sumin
 * Yiwei
 * Tangent (Tianjian)
-* Shi (Jiayin)
+* Shi
 * Cara (Kexin)
 
