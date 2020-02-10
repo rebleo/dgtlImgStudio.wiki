@@ -23,5 +23,3 @@
 3. Attend Processing Community Day on Saturday February 8th
   * Write about your experience at PCD NYC on your new website. What did you learn, who did you meet? Include pictures - push the changes to yr repo or put on Google doc or other networked place + post a link to it below.
 
-##### Student PCD NYC Reponses
-* REbeeca - [My response](http://www.google.com)
