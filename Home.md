@@ -3,7 +3,7 @@
 * Shailee  👍
 * Amber😁😋----(https://Jiahao-Fu-Amber.github.io/)
 * Nancy -- [⚡️](https://nancyhuhw.github.io/)
-* Sumin
+* Sumin -- (Sumin-Lee-7g.github.io)
 * Yiwei🥥
 * Tangent (Tianjian)--[My Tumblr](https://tianjiandigitalartspracticum.tumblr.com/)
 * Shi
