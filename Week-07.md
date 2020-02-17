@@ -1,0 +1,6 @@
+##### Monday March 9
+* Critique
+
+
+##### Assignment:
+* On your class website - create a webpage for your project 1 idea. Describe the project and add any images if applicable.
