@@ -1,6 +1,6 @@
 ###### Class Websites
 * Rebecca 🎥 🎥 🎥 -- [My Great Website](https://rebleo.github.io/)
-* Shailee  👍[my website](file:///C:/Users/Shailee/Desktop/DgtlImg/sdixit-40.github.io/index.html)
+* Shailee  👍(file:///C:/Users/Shailee/Desktop/DgtlImg/sdixit-40.github.io/index.html)
 * Amber😁😋----(https://Jiahao-Fu-Amber.github.io/)
 * Nancy -- [⚡️](https://nancyhuhw.github.io/)
 * Sumin -- (http://Sumin-Lee-7g.github.io/)
