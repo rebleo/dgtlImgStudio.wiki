@@ -10,4 +10,5 @@
 4. Finish your Lorna Simpson / Barbara Kruger inspired webpages. Push the code to your Github pages + post a link below. 
 ##### [HTML Resources](https://github.com/rebleo/webDevSpring2020/blob/master/week02/week02.md)
 ##### [CSS Resources](https://github.com/rebleo/webDevSpring2020/blob/master/week03/week03.md)
+##### [More CSS](https://github.com/rebleo/webDevSpring2020/blob/master/week04/week04.md)
 
