@@ -9,4 +9,5 @@
 3. Read: [Web Work - A history of internet art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf)
 4. Finish your Lorna Simpson / Barbara Kruger inspired webpages. Push the code to your Github pages + post a link below. 
 ##### [HTML Resources](https://github.com/rebleo/webDevSpring2020/blob/master/week02/week02.md)
+##### [CSS Resources](https://github.com/rebleo/webDevSpring2020/blob/master/week03/week03.md)
 
