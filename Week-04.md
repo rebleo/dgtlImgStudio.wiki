@@ -14,4 +14,4 @@
 
 ##### Student Work:
 * Rebecca - [When I hear the word culture...](https://rebleo.github.io/prtt/week04/)
- Tianjian- [Hello Kitty](https://tianjianokita.github.io/week04/)
+* Tianjian- [Hello Kitty](https://tianjianokita.github.io/week04/)
