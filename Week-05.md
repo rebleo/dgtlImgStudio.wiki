@@ -1,7 +1,7 @@
 ##### February 24
 * Web page discussion
 * Schedule student research presentations
-* Net.Art
+* [Net.Art](https://github.com/rebleo/dgtlImgStudio/blob/master/week05/week05.pdf)
 * Intro to p5.js
 ##### Assignment
 * Your next assignment is to create a web-based artwork. It must be hosted on your github pages - it is due in class Monday March 9 - during critique. You can do this using HTML + CSS, or p5.js.
