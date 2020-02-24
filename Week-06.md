@@ -1,4 +1,5 @@
 ##### Monday March 2
+* Generative Art and Digital Imaging
 * Code Studio
 
 
