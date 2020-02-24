@@ -5,7 +5,7 @@
 * Intro to p5.js
 ##### Assignment
 * Your next assignment is to create a web-based artwork. It must be hosted on your github pages - it is due in class Monday March 9 - during critique. You can do this using HTML + CSS, or p5.js.
-* Think about how you can use the web browser as a medium - what properties of networked media can you introduce into yr creative practice? On what screen do you want your viewers to encounter the work? On their mobile device, their laptop, on a computer installed in a gallery? Do you want your work to be: Text + image? Interactive? Narrative? Generative? 
+* Think about how you can use the web browser as a medium - what properties of networked media can you introduce into yr creative practice - on what screen do you want your viewers to encounter the work? On their mobile device, their laptop, on a computer installed in a gallery? Do you want your work to be: Poetic: text + image? Interactive? Narrative? Generative? 
 Example Ideas:
   * A hyper-text Narrative - using the logic of hyper linking html pages - create a non-linear "story" that guides your viewer through an experience
   * Generative: Using code, you can creative a visual experience that is different every time the viewer refreshes the page.
