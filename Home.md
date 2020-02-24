@@ -5,7 +5,7 @@
 * Nancy -- [⚡️](https://nancyhuhw.github.io/)
 * Sumin -- (http://Sumin-Lee-7g.github.io/)
 * Yiwei🥥 [My Website](https://ylux25.github.io/)
-* Tangent (Tianjian)--[My Tumblr](https://tianjiandigitalartspracticum.tumblr.com/)
+* Tangent (Tianjian)--[My Tumblr](https://tianjianokita.github.io/)
 * Shi_(https://jshiafk.github.io)
 * Cara (Kexin) 👿🍜# (https://kxux3.github.io)
 * Mohit [Digital Imaging Studio- MS](https://mohitshukla02.github.io/)
