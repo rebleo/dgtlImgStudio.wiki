@@ -4,9 +4,11 @@
 * [Net.Art](https://github.com/rebleo/dgtlImgStudio/blob/master/week05/week05.pdf)
 * Intro to p5.js
 ##### Resources:
-* [p5.js References](https://p5js.org/reference/)
-* [p5.js Example Code](https://p5js.org/examples/)
-* [shiffman's p5.js Workflow](https://www.youtube.com/watch?v=HZ4D3wDRaec)
+* p5.js 
+  * [p5.js References](https://p5js.org/reference/)
+  * [p5.js Example Code](https://p5js.org/examples/)
+  * [shiffman's p5.js Workflow](https://www.youtube.com/watch?v=HZ4D3wDRaec)
+* [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
 ##### Assignment
 * Your next assignment is to create a web-based artwork. It must be hosted on your github pages - it is due in class Monday March 9 - during critique. You can do this using HTML + CSS, or p5.js.
 * Think about how you can use the web browser as a medium - what properties of networked media can you introduce into yr creative practice - on what screen do you want your viewers to encounter the work? On their mobile device, their laptop, on a computer installed in a gallery? Do you want your work to be: Poetic: text + image? Interactive? Narrative? Generative? 
