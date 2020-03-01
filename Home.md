@@ -3,7 +3,7 @@
 * Shailee  👍(file:///C:/Users/Shailee/Desktop/DgtlImg/sdixit-40.github.io/index.html)
 * Amber😁😋----(https://Jiahao-Fu-Amber.github.io/)
 * Nancy -- [⚡️](https://nancyhuhw.github.io/)
-* Sumin -- (http://Sumin-Lee-7g.github.io/)
+* Sumin --🐔 [ http://Sumin-Lee-7g.github.io/ ]
 * Yiwei🥥 [My Website](https://ylux25.github.io/)
 * Tangent (Tianjian)--[My web](https://tianjianokita.github.io/)
 * Shi_(https://jshiafk.github.io)
