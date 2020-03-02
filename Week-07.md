@@ -3,4 +3,4 @@
 
 
 ##### Assignment:
-* On your class website - create a webpage for your project 1 idea. Describe the project and add any images if applicable.
+* On your class website - create a webpage for your project 1 idea. Describe the project and add any images if applicable. Find "blog" template code here.
