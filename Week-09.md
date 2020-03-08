@@ -1,3 +1,3 @@
 ##### Monday March 30
-* Student research presentation 3 + 4
+* Amber + Sumin's Research Presentation
 * Project 1 Studio
