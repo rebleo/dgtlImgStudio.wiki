@@ -12,6 +12,9 @@ Presentations must be about 7 minutes long. I **strongly** encourage you practic
 ###### Reading:
 * [The Medium is the Massage - Marshall McLuhan, 1967](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
 * Be prepared to discuss the reading in class. Write a blog post + link to it below if that helps your process. 
-###### Project 1
+##### Project 1
 The next project is of your choosing but must be considered conceptually + formally. Why do you want to make work about X, who or what artists + movements inspire you or do you want your work to be in conversation with?
-* On your class website - create a webpage for your project 1 idea - it is essentially a blog post. Feel free to use [this sample code](https://github.com/rebleo/dgtlImgStudio/tree/master/week07) I made for this purpose. Describe the project and add any images of works in progress. In your writing you must address the medium you are choosing and reasons why. Think of the aesthetic properties of the form and write about what interests you about it ("I like the clarity of HD video", "I like that ink jet prints hang on a wall. I can make an edition + sell them", etc.). When you are done writing, **PUSH YOUR CODE TO GITHUB + POST A LINK TO YOUR BLOG POST BEFORE 12PM ON SUNDAY MARCH 22!!!**
+###### For Next Class
+On your class website - create a webpage for your project 1 idea - it is essentially a blog post. Feel free to use [this sample code](https://github.com/rebleo/dgtlImgStudio/tree/master/week07) I made for this purpose. Describe the project and add any images of works in progress. 
+
+In your writing you must address the medium you are choosing and reasons why. Think of the aesthetic properties of the form and write about what interests you about it ("I like the clarity of HD video", "I like that ink jet prints hang on a wall. I can make an edition + sell them", etc.). When you are done writing, **PUSH YOUR CODE TO GITHUB + POST A LINK TO YOUR BLOG POST BEFORE 12PM ON SUNDAY MARCH 22!!!**
