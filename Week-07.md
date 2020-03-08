@@ -15,6 +15,6 @@ Presentations must be about 7 minutes long. I **strongly** encourage you practic
 ##### Project 1
 The next project is of your choosing but must be considered conceptually + formally. Why do you want to make work about X, who or what artists + movements inspire you or do you want your work to be in conversation with?
 ###### For Next Class
-On your class website - create a webpage for your project 1 idea - it is essentially a blog post. Feel free to use [this sample code](https://github.com/rebleo/dgtlImgStudio/tree/master/week07) I made for this purpose. Describe the project and add any images of works in progress. 
+On your class website - create a webpage for your project 1 idea - it is essentially a blog post. Feel free to use [this sample code](https://github.com/rebleo/dgtlImgStudio/tree/master/week07) - [view it here](https://rebleo.github.io/prtt/week07/) - I made for this purpose. Describe the project and add any images of works in progress. 
 
 In your writing you must address the medium you are choosing and reasons why. Think of the aesthetic properties of the form and write about what interests you about it ("I like the clarity of HD video", "I like that ink jet prints hang on a wall. I can make an edition + sell them", etc.). When you are done writing, **PUSH YOUR CODE TO GITHUB + POST A LINK TO YOUR BLOG POST BEFORE 12PM ON SUNDAY MARCH 22!!!**
