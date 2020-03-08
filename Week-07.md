@@ -6,7 +6,7 @@
 ##### Post a link to your web-based work here:
 
 
-##### Assignment:
+##### Assignment For Next Class - Monday March 23:
 * Read: [The Medium is the Massage - Marshall McLuhan, 1967](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
 * Be prepared to discuss the reading in class
 * On your class website - create a webpage for your project 1 idea - think of this as a blog post. Feel free to use [this sample code](https://github.com/rebleo/dgtlImgStudio/tree/master/week07) I made for this purpose. Describe the project and add any images of works in progress. Please address the medium you are choosing and reasons why. Think of the aesthetic properties of the form and write about what you like about it ("i like the clarity of HD video", "i like that ink jet prints hang on a wall, I can make multiple + sell them", etc.). When you are done writing, **PUSH YOUR CODE TO GITHUB + POST A LINK TO YOUR BLOG POST BEFORE 12PM ON SUNDAY MARCH 22!!!**
