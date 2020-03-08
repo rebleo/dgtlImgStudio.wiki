@@ -1,6 +1,6 @@
 ##### Monday March 9
 * Web Work Critique
-* The Medium is the Message
+* [The Medium is the Message](https://web.mit.edu/allanmc/www/mcluhan.mediummessage.pdf)
 * Making prints from Code
 
 
