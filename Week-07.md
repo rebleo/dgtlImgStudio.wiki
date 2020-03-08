@@ -17,4 +17,6 @@ The next project is of your choosing but must be considered conceptually + forma
 ###### For Next Class
 On your class website - create a webpage for your project 1 idea - it is essentially a blog post. Feel free to use [this sample code](https://github.com/rebleo/dgtlImgStudio/tree/master/week07) - [view it here](https://rebleo.github.io/prtt/week07/) - I made for this purpose. Describe the project and add any images of works in progress. 
 
-In your writing you must address the medium you are choosing and reasons why. Think of the aesthetic properties of the form and write about what interests you about it ("I like the clarity of HD video", "I like that ink jet prints hang on a wall. I can make an edition + sell them", etc.). When you are done writing, **PUSH YOUR CODE TO GITHUB + POST A LINK TO YOUR BLOG POST BEFORE 12PM ON SUNDAY MARCH 22!!!**
+In your writing you must address the medium you are choosing and reasons why. Think of the aesthetic properties of the form and write about what interests you about it ("I like the clarity of HD video", "I like that ink jet prints hang on a wall. I can make an edition + sell them", etc.). When you are done writing, **PUSH YOUR CODE TO GITHUB + POST A LINK TO YOUR BLOG POST BEFORE 12PM ON SUNDAY MARCH 22!**
+
+If you are having issues with Github Pages please email me + set up office hours.
