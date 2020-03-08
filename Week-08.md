@@ -1,3 +1,3 @@
 ##### March 23
-* Student research presentation 1 + 2
+* Shailee + Shi's Research Presentations
 * Project 1 Discussion
