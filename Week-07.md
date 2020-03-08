@@ -3,8 +3,6 @@
 * The Medium is the Message
 * Making prints from Code
 
-##### Post a link to your web-based work here:
-
 
 ##### Assignment For Next Class - Monday March 23:
 ###### Research Presentations start next class with Shailee + Shi
