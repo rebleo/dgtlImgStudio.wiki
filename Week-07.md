@@ -1,6 +1,7 @@
 ##### Monday March 9
 * Web Work Critique
 * [The Medium is the Message](https://web.mit.edu/allanmc/www/mcluhan.mediummessage.pdf)
+* [Medium Lecture Notes](https://github.com/rebleo/dgtlImgStudio/blob/master/week07/week07.pdf)
 
 
 ##### Assignment For Next Class - Monday March 23:
