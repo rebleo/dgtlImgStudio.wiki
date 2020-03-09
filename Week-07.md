@@ -6,7 +6,7 @@
 
 ##### Assignment For Next Class - Monday March 23:
 ###### Artist / Movements - Research Presentations start next class with Shailee + Shi
-Presentations must be about 7 minutes long. I **strongly** encourage you practice a few times. They must include a slide deck (Google slides, Powerpoint, Apple Keynote) with images of artists, their works + other contextual material. If listing a work of art include the title, date, medium + dimensions. 
+Presentations must be about 7 minutes long. I **strongly** encourage you practice a few times. They must include a slide deck (Google slides, Powerpoint, Apple Keynote) with images of artists, their works + other contextual material. If listing a work of art include the title, date, medium + dimensions. The critique will be on April 6.
 ###### Reading:
 * [The Medium is the Massage - Marshall McLuhan, 1967](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
 * Be prepared to discuss the reading in class. Write a blog post + link to it below if that helps your process. 
