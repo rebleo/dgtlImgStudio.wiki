@@ -1,3 +1,4 @@
 ##### Monday March 30
+* Shailee + Shi's Research Presentations
 * Amber + Sumin's Research Presentation
-* Project 1 Studio
+* Discuss "Project 1"
