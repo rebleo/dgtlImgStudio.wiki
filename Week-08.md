@@ -1,6 +1,3 @@
 ##### March 23
+Class cancelled
 
-* Project 1 Discussion
-
-##### Project 1 proposals:
-* Rebecca - [Print drawings idea]()
