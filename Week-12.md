@@ -1,2 +1,2 @@
 ##### Monday April 20
-* TBD
+* Yiwei, Cara + Tangent's Research Presentations
