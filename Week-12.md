@@ -1,2 +1,7 @@
 ##### Monday April 20
-* Mohit +  Nancy's Research Presentations 
+* Sumin, Mohit +  Nancy's Research Presentations 
+* Critiques:
+  * Nancy
+  * Tangent + Shi
+  * Cara
+  * maybe Mohit
