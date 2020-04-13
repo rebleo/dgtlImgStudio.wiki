@@ -1,5 +1,9 @@
 #### Monday April 13
 * Amber + Sumin's Research Presentation
+##### HW Make sure to look at the following work of Mohit's in depth:
+* 
+*
+*
 ##### Online Exhibitions:
 * Rhizome
 * [We Link](http://we-link.chronusartcenter.org/)
