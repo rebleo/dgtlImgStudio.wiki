@@ -1,5 +1,7 @@
 #### Monday April 13
-* Amber + Sumin's Research Presentation
+* Project check ins
+* Amber's Research Presentation
+* networks, information
 ##### HW Make sure to look at the following work of Mohit's in depth:
 I'm working on creating a body of work which include daily spitpaints using [Google TiltBrush](https://www.tiltbrush.com/). 
 
