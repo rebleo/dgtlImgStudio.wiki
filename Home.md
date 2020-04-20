@@ -7,6 +7,6 @@
 * Yiwei🥥 [My Website](https://ylux25.github.io/)
 * Tangent (Tianjian)--[My web](https://tianjianokita.github.io/)
 * Shi_(https://jshiafk.github.io/index.html)
-* Cara (Kexin) 👿🍜# (https://kxux3.github.io/homepage.html/)
+* Cara (Kexin) 👿🍜# (https://kxux3.github.io/homepage.html)
 * Mohit [Digital Imaging Studio- MS](https://mohitshukla02.github.io/)
 
