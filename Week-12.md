@@ -4,4 +4,3 @@
   * Nancy
   * Tangent + Shi
   * Cara
-  * maybe Mohit
