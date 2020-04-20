@@ -1,5 +1,5 @@
 ##### Monday April 20
-* Sumin, Mohit +  Nancy's Research Presentations 
+* Sumin + Mohit Research Presentations 
 * Critiques:
   * Nancy
   * Tangent + Shi
